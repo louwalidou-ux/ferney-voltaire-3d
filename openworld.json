@@ -1,0 +1,56 @@
+{
+    "format":  "openworld",
+    "version":  2,
+    "town":  {
+                 "name":  "Ferney-Voltaire",
+                 "insee_code":  "01160"
+             },
+    "map":  {
+                "title":  "Ferney-Voltaire 3D",
+                "author":  "Walid",
+                "code":  "https://github.com/Open3DWorld/methode",
+                "style":  "low-poly"
+            },
+    "licences":  {
+                     "code":  "MIT",
+                     "models":  "IGN BD TOPO - Licence Ouverte 2.0"
+                 },
+    "frame":  {
+                  "origin":  {
+                                 "lat":  46.25197,
+                                 "lon":  6.106141,
+                                 "altitude_m":  400.3
+                             },
+                  "bounds":  {
+                                 "west":  -1700,
+                                 "east":  1700,
+                                 "south":  -1700,
+                                 "north":  1700
+                             },
+                  "vertical_datum":  "NGF-IGN69"
+              },
+    "models":  {
+                   "light":  "openworld/map.glb"
+               },
+    "data":  [
+                 {
+                     "name":  "IGN RGE ALTI (terrain)",
+                     "licence":  "Licence Ouverte 2.0",
+                     "nature":  "measured"
+                 },
+                 {
+                     "name":  "IGN BD TOPO (building footprints and heights)",
+                     "licence":  "Licence Ouverte 2.0",
+                     "nature":  "measured"
+                 },
+                 {
+                     "name":  "Flat roofs and missing heights",
+                     "licence":  "Licence Ouverte 2.0",
+                     "nature":  "estimated"
+                 }
+             ],
+    "live":  [
+
+             ],
+    "display_permission":  true
+}
